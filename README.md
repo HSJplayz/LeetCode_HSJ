@@ -9,6 +9,7 @@
 | [0027-remove-element](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0053-maximum-subarray) |
+| [0078-subsets](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0136-single-number) |
@@ -66,6 +67,7 @@
 | ------- |
 | [0029-divide-two-integers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0389-find-the-difference) |
@@ -245,6 +247,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0078-subsets) |
 | [0301-remove-invalid-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1096-brace-expansion-ii) |
 ## Dynamic Programming
