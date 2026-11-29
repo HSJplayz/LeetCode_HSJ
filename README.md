@@ -417,6 +417,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Newton's Method
@@ -483,4 +484,8 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
