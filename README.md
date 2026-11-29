@@ -32,6 +32,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2451-odd-string-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2451-odd-string-difference) |
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -197,6 +198,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2451-odd-string-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2451-odd-string-difference) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -238,6 +240,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2299-strong-password-checker-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2299-strong-password-checker-ii) |
+| [2451-odd-string-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2451-odd-string-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3331-find-subtree-sizes-after-changes) |
