@@ -131,6 +131,7 @@
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0678-valid-parenthesis-string) |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1386-cinema-seat-allocation](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1386-cinema-seat-allocation) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -231,6 +232,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -266,6 +268,7 @@
 | [0115-distinct-subsequences](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0115-distinct-subsequences) |
 | [0678-valid-parenthesis-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0940-distinct-subsequences-ii) |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1872-stone-game-viii) |
@@ -356,6 +359,7 @@
 | [0283-move-zeroes](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0349-intersection-of-two-arrays) |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -497,4 +501,12 @@
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2076-process-restricted-friend-requests) |
+## Rolling Hash
+|  |
+| ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
+## Hash Function
+|  |
+| ------- |
+| [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
 <!---LeetCode Topics End-->
