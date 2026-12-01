@@ -83,6 +83,7 @@
 | [0035-search-insert-position](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0349-intersection-of-two-arrays) |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -100,6 +101,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -290,11 +292,13 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Number Theory
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2413-smallest-even-multiple) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -509,4 +513,20 @@
 |  |
 | ------- |
 | [1147-longest-chunked-palindrome-decomposition](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1147-longest-chunked-palindrome-decomposition) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
