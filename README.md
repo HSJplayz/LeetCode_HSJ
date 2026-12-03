@@ -38,6 +38,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -76,6 +77,7 @@
 | [0389-find-the-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0389-find-the-difference) |
 | [1386-cinema-seat-allocation](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
@@ -209,6 +211,7 @@
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -407,6 +410,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
+| [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -538,4 +542,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
+## Trie
+|  |
+| ------- |
+| [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
 <!---LeetCode Topics End-->
