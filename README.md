@@ -35,6 +35,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2295-replace-elements-in-an-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2295-replace-elements-in-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2451-odd-string-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2451-odd-string-difference) |
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
@@ -211,6 +212,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2295-replace-elements-in-an-array) |
 | [2451-odd-string-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2451-odd-string-difference) |
 | [2729-check-if-the-number-is-fascinating](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2729-check-if-the-number-is-fascinating) |
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
@@ -304,6 +306,7 @@
 | [0258-add-digits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0258-add-digits) |
 | [2169-count-operations-to-obtain-zero](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2169-count-operations-to-obtain-zero) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3498-reverse-degree-of-a-string) |
