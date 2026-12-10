@@ -329,6 +329,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -337,6 +338,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1202-smallest-string-with-swaps) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -345,6 +347,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1202-smallest-string-with-swaps) |
@@ -354,6 +357,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Stack
