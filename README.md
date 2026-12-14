@@ -33,6 +33,7 @@
 | [1872-stone-game-viii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2256-minimum-average-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2295-replace-elements-in-an-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2295-replace-elements-in-an-array) |
@@ -460,6 +461,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2747-count-zero-request-servers) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
