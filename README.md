@@ -105,6 +105,7 @@
 | [0067-add-binary](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0096-unique-binary-search-trees) |
 | [0258-add-digits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -287,6 +288,7 @@
 | [0032-longest-valid-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0096-unique-binary-search-trees) |
 | [0115-distinct-subsequences](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0115-distinct-subsequences) |
 | [0678-valid-parenthesis-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0940-distinct-subsequences-ii) |
@@ -330,6 +332,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -358,6 +361,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0096-unique-binary-search-trees) |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -540,6 +544,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0096-unique-binary-search-trees) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 ## Graph Theory
 |  |
