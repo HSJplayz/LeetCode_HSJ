@@ -31,6 +31,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1872-stone-game-viii) |
+| [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2164-sort-even-and-odd-indices-independently) |
@@ -346,6 +347,7 @@
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -357,6 +359,7 @@
 | [0301-remove-invalid-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1202-smallest-string-with-swaps) |
+| [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Tree
 |  |
@@ -495,6 +498,7 @@
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0835-image-overlap) |
+| [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Geometry
