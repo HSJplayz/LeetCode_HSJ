@@ -34,6 +34,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2104-sum-of-subarray-ranges) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2256-minimum-average-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -385,6 +386,7 @@
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
 |  |
@@ -586,4 +588,8 @@
 |  |
 | ------- |
 | [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
