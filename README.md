@@ -111,6 +111,7 @@
 | [0070-climbing-stairs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0096-unique-binary-search-trees) |
 | [0258-add-digits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0836-rectangle-overlap) |
@@ -602,4 +603,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
