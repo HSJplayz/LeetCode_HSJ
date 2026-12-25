@@ -84,6 +84,7 @@
 | [0136-single-number](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0191-number-of-1-bits) |
 | [0389-find-the-difference](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2932-maximum-strong-pair-xor-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2932-maximum-strong-pair-xor-i) |
@@ -115,6 +116,7 @@
 | [0319-bulb-switcher](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -360,6 +362,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -371,6 +374,7 @@
 | [0100-same-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1202-smallest-string-with-swaps) |
 | [1992-find-all-groups-of-farmland](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1992-find-all-groups-of-farmland) |
