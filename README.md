@@ -67,6 +67,7 @@
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -240,6 +241,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3842-toggle-light-bulbs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -333,6 +335,7 @@
 | [3360-stone-removal-game](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3842-toggle-light-bulbs) |
 ## Combinatorics
 |  |
 | ------- |
@@ -490,6 +493,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Enumeration
 |  |
