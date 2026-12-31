@@ -589,6 +589,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/HSJplayz/LeetCode_HSJ/tree/master/2076-process-restricted-friend-requests) |
 ## Rolling Hash
 |  |
